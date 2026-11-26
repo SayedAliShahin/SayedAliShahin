@@ -4,7 +4,7 @@
 
 ## About Me
 
-I am currently perusing my MA in Economics at(UIII) in Indonesia. I have been working with data around 2 years. I've worked on a data analytics internship, analyzed warehouse inventory in SQL, presented a 4-week pilot intervention to Amazon Fulfillment Centers' stakeholders and ran my own small business, tracking sales and inventory daily in Excel. Professional English communicator, available for remote work.
+Pursuing a Master's in Economics, I turn datasets into clear insights that help organizations do better. I grew up in the marketplace, spending over ten years selling clothes alongside my father, where I learned firsthand how customers decide, how pricing and inventory shape results, and how trust is built one conversation at a time. That experience led me to run my own small business, then to data analytics through projects and internships in SQL, Excel, Power BI, and Python. My work in social-emotional learning facilitation strengthened how I listen actively, so my insights are trusted and actionable on. I thrive on well-planned work delivered on time, and I am committed to universal ethical values, including honesty, fairness, and respect, in how I handle data and people. Professional English communicator (TOEFL: 85), available for remote work.
 
 ## Technical Skills
 
