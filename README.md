@@ -27,4 +27,4 @@ Sentiment and theme analysis of 150 employee comments. Pay rated highest (3.72/5
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/sayed-ali-shahin-0ab5a8398/) · Sayed.shahin@students.uiii.ac.id · Indonesia (open to remote)
+[LinkedIn](https://www.linkedin.com/in/sayed-ali-shahin-0ab5a8398/), ali.sayed.shahin.2025@gmail.com · Indonesia (open to remote roles)
