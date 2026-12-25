@@ -5,7 +5,8 @@
 
 ## About Me
 
-**Pursuing a Master's in Economics and a Runner 💪, I help small businesses/teams make clear decisions using data.** I grew up in the marketplace, spending **over 🔟 years selling clothes alongside my father**, where I learned firsthand how customers decide, how pricing and inventory influence results and how trust is built one conversation at a time. 
+**Pursuing a Master's in Economics and a Runner 💪, I help small businesses/teams make clear decisions using data.** I grew up in the marketplace, spending **over 🔟 years selling clothes alongside my father**, where I learned firsthand how customers decide, how pricing and inventory influence results and how trust is built one conversation 
+at a time. 
 That experience **led me to run my own small mobile accessories and software services business, then to data analytics alongside my MA (Economics) through projects and internships in SQL, Excel, Power BI, and Python**. My work in social-emotional learning facilitation strengthened how **I listen actively**, so I can understand what is the actual thing a business possibily need. I like well-planned works and I am committed to universal ethical values including honesty and respect in how I handle data and people. **Professional English communicator (TOEFL: 85), available for remote work.**
 
 ## Technical Skills
